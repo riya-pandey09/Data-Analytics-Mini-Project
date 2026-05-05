@@ -1,8 +1,8 @@
 # Data Analytics Mini Project
 
 ## Student Details
-- **Name:** Your Name
-- **Roll Number:** Your Roll Number
+- **Name:** Riya Pandey
+- **Roll Number:** SA-224
 
 ## Project Title
 Retail Sales Data Analysis
